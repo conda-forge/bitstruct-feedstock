@@ -31,7 +31,6 @@ test:
 about:
   home: https://github.com/eerimoq/bitstruct
   license: MIT
-  license_family: MIT
   license_file: LICENSE
   summary: Python bit pack/unpack package.
   description: |
