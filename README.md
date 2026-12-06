@@ -16,7 +16,6 @@ Documentation: http://bitstruct.readthedocs.io/en/latest/
 This module is intended to have a similar interface as the python struct module,
 but working on bits instead of primitive data types (char, int, ...).
 
-
 Current build status
 ====================
 
