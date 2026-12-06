@@ -6,3 +6,4 @@ conda_build:
   pkg_format: '2'
 provider:
   linux_aarch64: github_actions
+conda_build_tool: rattler-build
