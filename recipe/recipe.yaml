@@ -30,8 +30,18 @@ requirements:
 tests:
   - python:
       imports:
-        - bitstruct
-      pip_check: false
+        - ${{ name }}
+      pip_check: true
+  - requirements:
+      run:
+        - python
+        - pip
+        - pytest
+    files:
+      source:
+        - tests/
+    script:
+      - python -m pytest tests
 
 about:
   license: MIT
